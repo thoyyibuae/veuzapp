@@ -1,12 +1,17 @@
 import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 import 'package:veuzapp/services/connectivity_service.dart';
+import '../constants/widget_toast.dart';
 import '../models/session_model.dart';
 import '../models/location_model.dart';
 import '../models/tracking_session_model.dart';
 import '../services/database_service.dart';
 import '../services/firebase_service.dart';
 import '../services/location_service.dart';
+import 'package:fluttertoast/fluttertoast.dart' as FlutterToasts;
+import 'package:fluttertoast/fluttertoast.dart';
+
 
 class TrackingProvider with ChangeNotifier {
   final DatabaseService _databaseService = DatabaseService();
@@ -167,7 +172,10 @@ print("The stopped data :${updatedSession.toMap()}");
         await _firebaseService.syncLocationToFirestore(location);
         await _databaseService.markLocationAsSynced(location.id!);
       }
+      ToastMessage.successToast("Synced Success");
     } catch (e) {
+
+      ToastMessage.successToast("Syncing Failed : $e");
       print('Sync error: $e');
     }
   }
