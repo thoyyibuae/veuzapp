@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "330138905313",
+    "project_id": "veuzapp",
+    "storage_bucket": "veuzapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330138905313:android:5f389b9f2e08600325e5a0",
+        "android_client_info": {
+          "package_name": "com.example.veuzapp.veuzapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlbhN78IS9OTlpg6AiHlgwt7B6IyhQXqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
